@@ -33,6 +33,7 @@ runs/**
 !runs/**/evaluation/**/*.png
 !runs/**/evaluation_*/**/*.png
 /runs/v4.1/
+/runs/nasdaq100_real_smoke_20261128/
 
 # Publish only presentation artifacts from the V4.1 evaluation.
 /evaluation/v4.1/**
@@ -40,6 +41,13 @@ runs/**
 !/evaluation/v4.1/**/*.png
 !/evaluation/v4.1/**/*.pdf
 !/evaluation/v4.1/**/*.md
+
+# Publish only presentation artifacts from the V4.2 evaluation.
+/evaluation/v4.2/**
+!/evaluation/v4.2/**/
+!/evaluation/v4.2/**/*.png
+!/evaluation/v4.2/**/*.pdf
+!/evaluation/v4.2/**/*.md
 
 # Model binaries, raw training logs, scheduler output, and locks
 *.pt
